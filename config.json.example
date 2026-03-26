@@ -1,0 +1,10 @@
+{
+  "stops": [
+    { "id": "303131", "entity_id": "2", "name": "Home" },
+    { "id": "403431", "entity_id": "2", "name": "Work" }
+  ],
+  "poll_interval": 60,
+  "header_display_time": 2,
+  "buses_display_time": 5,
+  "display": "console"
+}

@@ -11,12 +11,6 @@
 *.gch
 *.pch
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
 # Compiled Dynamic libraries
 *.so
 *.dylib
@@ -37,5 +31,27 @@
 *.out
 *.app
 
-# debug information files
-*.dwo
+# Build directory
+build/
+bin/
+obj/
+out/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Project specific
+.env
+secrets.h
+.secrets.h
+*.log
+html
+.specify
+.gemini
+specs
+tests
+GEMINI.md
+config.json
