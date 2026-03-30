@@ -40,7 +40,7 @@ Create a `config.json` file to configure your stops and display timings.
     {
       "id": "202822",
       "entity_id": "2",
-      "name": "Merelbeke Home"
+      "name": "Home"
     }
   ],
   "poll_interval": 60,
